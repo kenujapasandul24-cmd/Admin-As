@@ -1,0 +1,6 @@
+{
+  "name": "ADMIN AS Top Up Store",
+  "description": "Your trusted Free Fire diamond top-up store with bank transfer verification and direct WhatsApp order sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
