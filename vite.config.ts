@@ -90,6 +90,7 @@ export default defineConfig(() => {
             {
               urlPattern: ({url}) =>
                 url.pathname.startsWith('/src/assets/images/') ||
+                url.pathname.startsWith('/assets/products/') ||
                 url.pathname.startsWith('/assets/aistudio/'),
               handler: 'StaleWhileRevalidate',
               options: {

@@ -62,13 +62,13 @@ export interface StoreSettings {
   ezCashNumbers: EzCashNumber[];
 }
 
-// Generated product artwork paths matching uploaded reference screenshots (no prices in images)
+// Product artwork cropped directly from the store's uploaded photos (no prices/buttons)
 export const PRODUCT_IMAGES = {
-  diamondsChest: '/src/assets/images/ff_diamonds_chest_1798105728123.jpg',
-  membershipWeeklyLite: '/src/assets/images/ff_membership_weekly_lite_1798105729049.jpg',
-  membershipWeekly: '/src/assets/images/ff_membership_weekly_1798105725332.jpg',
-  membershipMonthly: '/src/assets/images/ff_membership_monthly_1798105727272.jpg',
-  levelUpPass: '/src/assets/images/ff_level_up_pass_1798105727365.jpg',
+  diamondsChest: '/assets/products/diamonds_chest.jpg',
+  membershipWeeklyLite: '/assets/products/membership_weekly_lite.jpg',
+  membershipWeekly: '/assets/products/membership_weekly.jpg',
+  membershipMonthly: '/assets/products/membership_monthly.jpg',
+  levelUpPass: '/assets/products/level_up_pass.jpg',
   evoAccess: '/src/assets/images/ff_evo_access_badge_1798105728753.jpg',
 } as const;
 
@@ -120,8 +120,8 @@ export const DEFAULT_STORE_SETTINGS: StoreSettings = {
   tagline: 'YOUR TRUSTED FREE FIRE DIAMOND STORE',
   regionLabel: 'SG Region · Sri Lanka',
   logoPath: '/assets/aistudio/IMG-20261224-WA0038_34f14af1.jpg',
-  whatsappBusinessNumber: '94776497460',
-  whatsappDisplayNumber: '0776497460',
+  whatsappBusinessNumber: '94707604564',
+  whatsappDisplayNumber: '0707604564',
   supportEmail: 'support@adminastopup.lk',
   supportHours: 'Daily · 8:00 AM – 11:30 PM (IST)',
   bocBank: {
@@ -402,7 +402,7 @@ export const DEFAULT_PACKAGES: DiamondPackage[] = [
 
 // Preserve exact existing key for Diamonds & Level Up local price overrides
 const PACKAGES_STORAGE_KEY = 'admin_as_packages_v1';
-const SETTINGS_STORAGE_KEY = 'admin_as_store_settings_v2';
+const SETTINGS_STORAGE_KEY = 'admin_as_store_settings_v4';
 
 export function loadStoredPackages(): DiamondPackage[] {
   if (typeof window === 'undefined') return DEFAULT_PACKAGES;
